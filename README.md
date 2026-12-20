@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Attendance System using Face Recognition
 
 Next.js + PostgreSQL dashboard that enrolls your own student-face dataset, recognises
@@ -96,3 +97,8 @@ Records appear in the dashboard with `esp32-cam` in the Device column.
 | "database app_db does not exist" | `psql -U postgres -c "CREATE DATABASE app_db;"` |
 | No faces detected in dataset photos | Use clear, front-facing photos; very small/blurry faces are skipped (reported per student). |
 | Camera won't start | Allow camera permission, close other apps using the webcam, use `localhost`. |
+=======
+# SMART-ATTENDANCE-SYSTEM-USING-FACE-RECOGNITION
+>>>>>>> origin/main
+
+
